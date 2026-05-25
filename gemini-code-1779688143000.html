@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LENTERA - Jembatan Informasi Kesejahteraan</title>
+    <!-- Tailwind CSS untuk Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- 1. NAVBAR / NAVIGASI -->
+    <nav class="bg-blue-600 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-lightbulb text-yellow-300 text-2xl animate-pulse"></i>
+                <span class="text-xl font-bold tracking-wider">LENTERA</span>
+            </div>
+            <div class="hidden md:flex space-x-6 font-medium">
+                <a href="#beranda" class="hover:text-blue-200 transition">Beranda</a>
+                <a href="#peta-bantuan" class="hover:text-blue-200 transition">Peta Bantuan</a>
+                <a href="#panduan" class="hover:text-blue-200 transition">Panduan Birokrasi</a>
+                <a href="#pengaduan" class="hover:text-blue-200 transition">Forum Aspirasi</a>
+            </div>
+            <span class="bg-blue-700 text-xs px-3 py-1.5 rounded-full font-semibold border border-blue-400">
+                <i class="fa-solid fa-user-graduate mr-1"></i> Mode Agen Mahasiswa
+            </span>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION / BANNER UTAMA -->
+    <header id="beranda" class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-indigo-800 text-xs text-indigo-200 font-bold px-3 py-1 rounded-full uppercase tracking-wider">Adaptasi Framework BIMMA</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold mt-4 leading-tight">
+                Digitalisasi Pemberdayaan Sosial & Layanan Terpadu Kesejahteraan
+            </h1>
+            <p class="mt-4 text-lg text-blue-100 max-w-2xl mx-auto">
+                Menjadi "Last Mile Delivery" untuk memangkas kesenjangan informasi dan birokrasi bagi masyarakat prasejahtera melalui pendampingan mahasiswa.
+            </p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#peta-bantuan" class="bg-amber-400 hover:bg-amber-500 text-blue-900 font-bold px-6 py-3 rounded-lg shadow transition">
+                    <i class="fa-solid fa-search mr-2"></i> Cek Info Bansos
+                </a>
+                <a href="#pengaduan" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-700 font-semibold px-6 py-3 rounded-lg transition">
+                    <i class="fa-solid fa-file-pen mr-2"></i> Laporkan Masalah
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FITUR UTAMA: PETA BANTUAN (INTEGRASI SATU PINTU) -->
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <section id="peta-bantuan" class="mb-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">📍 Peta Informasi Bantuan Sosial</h2>
+                <p class="text-gray-600 mt-2">Alur, syarat, dan kriteria penerima manfaat bantuan jaminan sosial yang disederhanakan.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1: PKH -->
+                <div class="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden hover:shadow-xl transition">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center text-xl font-bold mb-4">PKH</div>
+                        <h3 class="text-xl font-bold mb-2">Program Keluarga Harapan</h3>
+                        <p class="text-sm text-gray-600 mb-4">Bantuan bersyarat untuk keluarga miskin yang memiliki ibu hamil, anak sekolah, lansia, atau disabilitas.</p>
+                        <div class="border-t pt-4 text-xs text-gray-500 space-y-1">
+                            <p><strong>Syarat Utama:</strong> Terdaftar di DTKS, memiliki komponen KK sosial.</p>
+                            <p><strong>Penyaluran:</strong> 4 Tahap per tahun via Himbara/Pos.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2: KIS -->
+                <div class="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden hover:shadow-xl transition">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl font-bold mb-4">KIS</div>
+                        <h3 class="text-xl font-bold mb-2">Kartu Indonesia Sehat (PBI)</h3>
+                        <p class="text-sm text-gray-600 mb-4">Jaminan kesehatan gratis dari pemerintah agar warga prasejahtera mendapatkan layanan medis tanpa biaya.</p>
+                        <div class="border-t pt-4 text-xs text-gray-500 space-y-1">
+                            <p><strong>Syarat Utama:</strong> Masyarakat kategori miskin/tidak mampu secara ekonomi.</p>
+                            <p><strong>Fasilitas:</strong> Berobat gratis di Puskesmas & RS Rujukan.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3: KIP -->
+                <div class="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden hover:shadow-xl transition">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center text-xl font-bold mb-4">KIP</div>
+                        <h3 class="text-xl font-bold mb-2">Kartu Indonesia Pintar</h3>
+                        <p class="text-sm text-gray-600 mb-4">Bantuan tunai pendidikan untuk anak usia sekolah guna mencegah angka putus sekolah di Indonesia.</p>
+                        <div class="border-t pt-4 text-xs text-gray-500 space-y-1">
+                            <p><strong>Syarat Utama:</strong> Usia 6-21 tahun, anak dari keluarga penerima PKH/KKS.</p>
+                            <p><strong>Cakupan:</strong> SD, SMP, SMA, hingga Perguruan Tinggi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200 mb-16">
+
+        <!-- 4. PANDUAN BIROKRASI -->
+        <section id="panduan" class="mb-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">📄 Panduan Administrasi Birokrasi</h2>
+                <p class="text-gray-600 mt-2">Langkah awal melengkapi dokumen kependudukan sebagai syarat mutlak pengajuan bantuan.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 max-w-4xl mx-auto">
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-amber-100 text-amber-600 p-3 rounded-full mt-1 font-bold">1</div>
+                        <div>
+                            <h4 class="text-lg font-bold">Penerbitan KTP / KK Baru</h4>
+                            <p class="text-sm text-gray-600 mt-1">Warga dipandu mengurus surat pengantar RT/RW, lalu mahasiswa mendampingi validasi berkas ke Kantor Kecamatan atau Disdukcapil setempat agar NIK aktif dan padan dengan data pusat.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 border-t pt-6">
+                        <div class="bg-amber-100 text-amber-600 p-3 rounded-full mt-1 font-bold">2</div>
+                        <div>
+                            <h4 class="text-lg font-bold">Pengusulan Masuk DTKS</h4>
+                            <p class="text-sm text-gray-600 mt-1">Pendaftaran Data Terpadu Kesejahteraan Sosial (DTKS) melalui Musyawarah Kelurahan (Muskel) atau pengusulan mandiri via aplikasi sistem informasi sosial dinas terkait.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200 mb-16">
+
+        <!-- 5. FORUM ASPIRASI & PENAGADUAN (FORM INTERAKTIF) -->
+        <section id="pengaduan" class="mb-16">
+            <div class="grid md:grid-cols-2 gap-10 items-start">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900">📣 Forum Aspirasi & Pengaduan</h2>
+                    <p class="text-gray-600 mt-3 leading-relaxed">
+                        Menemukan kasus bansos salah sasaran, warga lansia sebatang kara yang belum tersentuh bantuan, atau kendala adminduk? 
+                    </p>
+                    <p class="text-gray-600 mt-2 leading-relaxed">
+                        Gunakan formulir ini. Sebagai **Agen Mahasiswa LENTERA**, kamu bertindak sebagai jembatan yang mencatat data riil lapangan untuk diteruskan ke instansi berwenang.
+                    </p>
+                    <div class="mt-6 space-y-3">
+                        <div class="flex items-center space-x-3 text-sm text-gray-600">
+                            <i class="fa-solid fa-circle-check text-green-500"></i>
+                            <span>Data otomatis masuk ke basis data monitoring.</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-sm text-gray-600">
+                            <i class="fa-solid fa-circle-check text-green-500"></i>
+                            <span>Memudahkan verifikasi faktual dinas sosial.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FORM SIMULASI -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <h3 class="text-xl font-bold mb-4 text-blue-900">Form Laporan Lapangan</h3>
+                    <form id="formLaporan" class="space-y-4" onsubmit="simpanLaporan(event)">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Nama Warga Penerima Manfaat</label>
+                            <input type="text" id="namaWarga" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Contoh: Ibu Aminah">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Wilayah / Alamat</label>
+                            <input type="text" id="alamat" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Nama Kampung / Kelurahan / Kecamatan">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Kategori Masalah</label>
+                            <select id="kategori" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                                <option>Bansos Tidak Tepat Sasaran</option>
+                                <option>Lansia Terlantar / Sakit</option>
+                                <option>Hambatan Dokumen Kependudukan</option>
+                                <option>Lainnya</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Deskripsi Detail Masalah</label>
+                            <textarea id="deskripsi" rows="3" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Ceritakan kondisi riil di lapangan..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition shadow">
+                            <i class="fa-solid fa-paper-plane mr-1"></i> Kirim Laporan Pengaduan
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- TAMPILAN MONITORING DATA MASUK -->
+            <div class="mt-12 bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                <h3 class="text-lg font-bold mb-4 text-gray-800"><i class="fa-solid fa-database text-blue-500 mr-2"></i>Live Monitoring Laporan Lapangan</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm border-collapse">
+                        <thead>
+                            <tr class="bg-gray-100 text-gray-600 font-bold uppercase text-xs">
+                                <th class="p-3">Warga</th>
+                                <th class="p-3">Wilayah</th>
+                                <th class="p-3">Kategori</th>
+                                <th class="p-3">Deskripsi</th>
+                                <th class="p-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelLaporan">
+                            <tr class="border-b">
+                                <td class="p-3 font-medium">Bapak Ayi</td>
+                                <td class="p-3">Kel. Batununggal</td>
+                                <td class="p-3"><span class="bg-red-100 text-red-700 text-xs px-2 py-0.5 rounded-full font-medium">Lansia Terlantar</span></td>
+                                <td class="p-3 text-gray-600">Lansia sebatang kara, sakit menahun, belum tercover KIS PBI.</td>
+                                <td class="p-3"><span class="text-amber-600 font-semibold text-xs"><i class="fa-solid fa-spinner animate-spin mr-1"></i>Diverifikasi Mahasiswa</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-10 px-4 border-t-4 border-blue-600">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 items-center">
+            <div>
+                <p class="text-white font-bold text-lg">LENTERA</p>
+                <p class="text-sm mt-1">Platform Inovasi Sosial Terintegrasi Satu Pintu.</p>
+                <p class="text-xs text-gray-500 mt-4">&copy; 2026 Proyek Kelompok Sosial E. Hak Cipta Dilindungi.</p>
+            </div>
+            <div class="text-sm md:text-right space-y-1">
+                <p class="font-semibold text-gray-300">Referensi Landasan:</p>
+                <p class="text-xs">Model Sistem: BIMMA Disnaker Kota Bandung</p>
+                <p class="text-xs">Konten Regulasi: Kebijakan Kementerian Sosial RI</p>
+                <p class="text-xs">Metode: Tridarma Perguruan Tinggi (Pengabdian Masyarakat)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 7. JAVASCRIPT UNTUK SIMULASI INPUT DATA -->
+    <script>
+        function simpanLaporan(event) {
+            event.preventDefault();
+
+            // Ambil data dari form
+            const nama = document.getElementById('namaWarga').value;
+            const alamat = document.getElementById('alamat').value;
+            const kategori = document.getElementById('kategori').value;
+            const deskripsi = document.getElementById('deskripsi').value;
+
+            // Target tabel
+            const tabel = document.getElementById('tabelLaporan');
+
+            // Buat baris baru di tabel
+            const barisBaru = document.createElement('tr');
+            barisBaru.className = "border-b bg-blue-50/50 animate-pulse";
+            barisBaru.innerHTML = `
+                <td class="p-3 font-medium">${nama}</td>
+                <td class="p-3">${alamat}</td>
+                <td class="p-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full font-medium">${kategori}</span></td>
+                <td class="p-3 text-gray-600">${deskripsi}</td>
+                <td class="p-3"><span class="text-green-600 font-semibold text-xs"><i class="fa-solid fa-circle-check mr-1"></i>Terkirim ke Server</span></td>
+            `;
+
+            // Masukkan ke baris paling atas tabel
+            tabel.insertBefore(barisBaru, tabel.firstChild);
+
+            // Reset form input setelah kirim
+            document.getElementById('formLaporan').reset();
+
+            // Hilangkan efek kedip animasi setelah 2 detik
+            setTimeout(() => {
+                barisBaru.classList.remove('animate-pulse');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
